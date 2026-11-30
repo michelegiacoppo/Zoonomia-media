@@ -1,5 +1,5 @@
 # zoonomia-media
 
-File pubblici (immagini e video) che la pagina Instagram Zoonomia pubblica tramite le API di Instagram. Instagram scarica i file da qui al momento della pubblicazione.
+Spazio di passaggio per le pubblicazioni Instagram di Zoonomia.
 
-Non contiene codice né dati privati: il motore è nel repository privato `zoonomia`.
+I file da pubblicare vengono caricati su un branch temporaneo, Instagram li scarica al momento della pubblicazione e il branch viene cancellato subito dopo. Qui non resta nulla: non contiene codice né dati privati.
